@@ -88,7 +88,7 @@ paxos算法本质上就是一个能持续进行的两阶段提交的算法。
 1. 如果Proposer收到来自半数以上的Acceptor对于其发出的编号为Mn的prepare请求的响应，那么它就会发送一个针对[Mn,Vn]议题的accept请求给Acceptor。Vn的值就是收到的响应中编号最大的议题的值，如果响应中不包含任何议题，那么它就是任意值。
 2. 如果Acceptor收到这个针对[Mn,Vn]议题的accept请求，只要该Acceptor尚未对编号大于Mn的prepare请求做出响应，它就可以通过这个议题。
 
-### 议题的获取
+### Learner议题的获取
 
 Leaner只能获取被选定的议题，也就是已经被半数以上Acceptor批准的议题。
 
